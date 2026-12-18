@@ -1,0 +1,685 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyP9FFDcasVCgHLqRKxvFMAQ",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/ryogeshraj056-netizen/Data-science/blob/main/numpy.function\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 1,
+      "metadata": {
+        "id": "1kGxT1myS_J1"
+      },
+      "outputs": [],
+      "source": [
+        "import numpy as np"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "np.array()\n",
+        "np.zero()\n",
+        "np.ones()\n",
+        "np.arange()\n",
+        "np.linspace()\n",
+        "np.reshape()\n",
+        "np.split()\n",
+        "np.ravel()\n",
+        "np.transpose()\n",
+        "np.sort()\n",
+        "np.eye()\n",
+        "np.full()\n",
+        "\n",
+        "Mathametical function\n",
+        "\n",
+        "np.add()\n",
+        "np.sub()\n",
+        "np.mul()\n",
+        "np.divide()\n",
+        "np.power()\n",
+        "np.exp()\n",
+        "np.log()\n",
+        "np.sin()\n",
+        "np.cos()\n",
+        "np.tan()\n",
+        "\n",
+        "Statical function\n",
+        "\n",
+        "np.sum()\n",
+        "np.min()\n",
+        "np.max()\n",
+        "np.argmax()\n",
+        "np.argmin()\n",
+        "\n",
+        "np.random.rand()\n",
+        "np.random.randn()\n",
+        "np.random.randint()\n",
+        "np.random.choice()\n",
+        "np.random.shuffle()\n"
+      ],
+      "metadata": {
+        "id": "r88jUF59TZBE"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = np.array([4, 6, 3])\n",
+        "print(a)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "5BYi8p9Zk_5m",
+        "outputId": "3da1a89d-858a-43c4-f3f6-45f0439d41b7"
+      },
+      "execution_count": 104,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[4 6 3]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = np.zeros(5)\n",
+        "print(a)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "jxjYpEM4k_vn",
+        "outputId": "f5dec75a-c40f-4b1d-fbcd-2571effcc321"
+      },
+      "execution_count": 105,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[0. 0. 0. 0. 0.]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = np.ones(5)\n",
+        "print(a)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "nZUqJ7Dbk_m5",
+        "outputId": "a0aa6b10-dd0f-4264-b4f5-1a9d851bdace"
+      },
+      "execution_count": 106,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[1. 1. 1. 1. 1.]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = np.arange(1, 10)\n",
+        "print(a)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "xFCaYIY3k_eK",
+        "outputId": "4b217d37-4ac1-4985-d2fc-ad7770e0eee6"
+      },
+      "execution_count": 107,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[1 2 3 4 5 6 7 8 9]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = np.linspace(1,4,3)\n",
+        "print(a)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "uT1mGNfuk_Xj",
+        "outputId": "8e04fbb7-af86-4856-d2e3-318214bd13f8"
+      },
+      "execution_count": 108,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[1.  2.5 4. ]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = np.array([1, 2, 3, 4, 5, 6])\n",
+        "\n",
+        "b = np.reshape(a, (2, 3))\n",
+        "print(b)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "uc2E-d1Of2s9",
+        "outputId": "8df52365-d7ad-4eb0-d80f-18244f45c4a9"
+      },
+      "execution_count": 54,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[[1 2 3]\n",
+            " [4 5 6]]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = np.array([[1, 2], [3, 4]])\n",
+        "\n",
+        "b = np.ravel(a)\n",
+        "print(b)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "095Rk2DlhXp5",
+        "outputId": "abfa41fd-1b16-457c-b058-f6b01ca68c17"
+      },
+      "execution_count": 59,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[1 2 3 4]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = np.array([[1, 2, 3],\n",
+        "              [4, 5, 6]])\n",
+        "\n",
+        "b = np.transpose(a)\n",
+        "print(b)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Cv2KRAnPhXi0",
+        "outputId": "0a71de63-443b-4a42-f981-500470be756c"
+      },
+      "execution_count": 60,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[[1 4]\n",
+            " [2 5]\n",
+            " [3 6]]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = np.array([1, 2, 3])\n",
+        "\n",
+        "print(np.add(a, 2))\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "gtS3P6Ldjzah",
+        "outputId": "0217def6-abb3-4c4a-c8cb-3e3ba56e8839"
+      },
+      "execution_count": 91,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[3 4 5]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = np.array([1, 2, 3])\n",
+        "\n",
+        "print(np.multiply(a, 4))\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "5M5FrYXNjzXJ",
+        "outputId": "2fc38d6a-2587-4a02-c728-8328dc75f985"
+      },
+      "execution_count": 92,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[ 4  8 12]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = np.array([1, 2, 3])\n",
+        "print(np.subtract(a, 6))\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "ic1J8kNZjzMo",
+        "outputId": "f88c3001-4a99-417c-a77a-8cc89ba582e3"
+      },
+      "execution_count": 93,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[-5 -4 -3]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = np.array([1, 2, 3])\n",
+        "print(np.divide(a, 2))\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "3XokcL7YkHsJ",
+        "outputId": "487aadda-628b-4a34-ff04-58bf38c8a467"
+      },
+      "execution_count": 94,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[0.5 1.  1.5]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = np.array([1, 2, 3])\n",
+        "print(np.power(a, 2))\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "mytcxGxWkHow",
+        "outputId": "ee553269-6823-43d8-b1ef-7130bccb9004"
+      },
+      "execution_count": 95,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[1 4 9]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = np.array([1, 2, 3])\n",
+        "print(np.exp(a))\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "HpmaFDPOkHmL",
+        "outputId": "1aca7360-f431-416d-9248-b72eb7ca48dc"
+      },
+      "execution_count": 96,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[ 2.71828183  7.3890561  20.08553692]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = np.array([1, 2, 3])\n",
+        "print(np.log(a))\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "oip9PA1ckXIO",
+        "outputId": "9ebc2530-9bd2-4df9-be00-a658931a76b3"
+      },
+      "execution_count": 100,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[0.         0.69314718 1.09861229]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = np.array([1, 2, 3])\n",
+        "print(np.sin(a))\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "69EHXJ8dkXE0",
+        "outputId": "ee37e0c7-040e-4e57-abfc-3efaa53b6692"
+      },
+      "execution_count": 99,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[0.84147098 0.90929743 0.14112001]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = np.array([1, 2, 3])\n",
+        "print(np.cos(a))\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "GP-4hMQ7kXCM",
+        "outputId": "a1265e35-d613-4270-c27c-c33613163ca2"
+      },
+      "execution_count": 98,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[ 0.54030231 -0.41614684 -0.9899925 ]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = np.array([1, 2, 3])\n",
+        "print(np.tan(a))\n",
+        "\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "5uuYOjMlkq8z",
+        "outputId": "34d76fbd-52e0-429a-f43e-2cf41a4e9b93"
+      },
+      "execution_count": 97,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[ 1.55740772 -2.18503986 -0.14254654]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = np.array([2, 8, 9, 4])\n",
+        "\n",
+        "print(np.sum(a))\n",
+        "print(np.min(a))\n",
+        "print(np.max(a))\n",
+        "print(np.argmin(a))\n",
+        "print(np.argmax(a))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "Dg5nnQSvWS4O",
+        "outputId": "c8e7ec33-aaaa-4159-d85c-6ba656d08a64"
+      },
+      "execution_count": 89,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "23\n",
+            "2\n",
+            "9\n",
+            "0\n",
+            "2\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = np.random.rand(5)\n",
+        "\n",
+        "print(a)\n",
+        "\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "oHRgnzlJeAWh",
+        "outputId": "6a086625-a77b-4bce-9b6c-4544ec1955b6"
+      },
+      "execution_count": 86,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[0.94099347 0.85072433 0.7957528  0.63098923 0.48124206]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = np.random.randn(5)\n",
+        "print(a)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "jK5UpDPEd_8s",
+        "outputId": "92ef98da-5989-4c85-ed92-4c8bee81233d"
+      },
+      "execution_count": 84,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[ 0.17498772 -0.4137948  -0.55153095 -0.63327355  1.77044523]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = np.random.rand(2,3)\n",
+        "print(a)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "tuWcnacti_mH",
+        "outputId": "f1af2e0f-14cd-4429-dc8a-c0d5acb7f12a"
+      },
+      "execution_count": 83,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[[0.29774639 0.82846123 0.15490971]\n",
+            " [0.20865066 0.93843885 0.12361193]]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = np.random.randint(1, 100, 2)\n",
+        "print(a)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "aVhid7Ipi_im",
+        "outputId": "03b3d51c-c63a-4305-fc36-8ab738b5ee43"
+      },
+      "execution_count": 90,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "[74 87]\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [],
+      "metadata": {
+        "id": "v8IPX7d1ju3f"
+      },
+      "execution_count": null,
+      "outputs": []
+    },
+    {
+      "cell_type": "code",
+      "source": [],
+      "metadata": {
+        "id": "LIiAYTN1juz-"
+      },
+      "execution_count": null,
+      "outputs": []
+    }
+  ]
+}
